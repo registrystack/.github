@@ -1,0 +1,8 @@
+# Funding channels for the Registry Stack organization.
+# Uncomment and fill the channels that apply, then commit. With every line
+# commented out, no sponsor button is shown.
+# Docs: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+# github: [jeremi]                       # GitHub Sponsors usernames
+# open_collective: registrystack          # Open Collective slug
+# custom: ["https://registrystack.org/"]  # Up to four custom URLs
