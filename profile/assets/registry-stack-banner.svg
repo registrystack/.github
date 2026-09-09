@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Registry Stack</title>
+  <desc id="desc">Maintain records. Share agreed facts. Open-source registry infrastructure.</desc>
+  <rect width="1200" height="300" fill="#173b7a"/>
+  <path d="M0 299h1200" stroke="#bca36d" stroke-width="2"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".12">
+    <path d="M950 0v300M1030 0v300M1110 0v300M1190 0v300M910 60h290M910 140h290M910 220h290"/>
+    <rect x="990" y="100" width="160" height="160"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M54 54h28v7H54zM54 66h40v7H54zM54 78h22v7H54z"/>
+    <text x="114" y="83" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">Registry Stack</text>
+    <text x="54" y="166" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">Maintain records. Share agreed facts.</text>
+    <text x="54" y="225" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#e1e8f2">Open-source registry infrastructure</text>
+  </g>
+</svg>
