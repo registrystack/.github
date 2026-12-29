@@ -10,8 +10,8 @@ Start with:
 
 - Product overview: <https://registrystack.org/>
 - Technical docs: <https://docs.registrystack.org/>
-- Create and query a registry: <https://docs.registrystack.org/dev/tutorials/first-breg/>
-- Get a signed assertion: <https://docs.registrystack.org/dev/start/evidence-quickstart/>
+- Create and query a registry: <https://docs.registrystack.org/tutorials/first-breg/>
+- Get a signed assertion: <https://docs.registrystack.org/tutorials/first-evidence-assertion/>
 
 Do not open public support requests for suspected vulnerabilities. Follow the
 security policy.
