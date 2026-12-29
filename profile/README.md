@@ -10,26 +10,38 @@
 </p>
 
 Registry Stack is **open-source software for institutions that maintain
-authoritative records and share the facts services need**. Build a registry,
-provide a signed answer to a defined question, or offer selected data from an
-existing source. Your organization controls the records and who can access them.
+authoritative records and share the facts services need**. Build a registry or
+use an existing source to give a signed answer to a specific question. Your
+organization controls the records and who can access them.
 
 ## Choose the component for your task
 
 | Component | What it helps you do | Try it |
 | --- | --- | --- |
-| **Base Registry Engine** | Build a writable registry from a declared data model, with PostgreSQL storage, a REST API, access controls, revision history, and audit records. | [Create and query your first registry](https://docs.registrystack.org/dev/tutorials/first-breg/) |
-| **Evidence Gateway** | Answer predefined questions using authoritative sources and return signed, minimum-disclosure assertions. A service can check adult status without receiving a name or date of birth. | [Get your first signed assertion](https://docs.registrystack.org/dev/start/evidence-quickstart/) |
-| **Registry Relay** | Expose selected, protected read-only data from an existing SQLite source. | [Publish a governed registry API](https://docs.registrystack.org/dev/tutorials/publish-governed-sqlite-registry/) |
+| **Base Registry Engine** | Build a writable registry from a declared data model, with PostgreSQL storage, a REST API, access controls, revision history, and audit records. | [Create and query your first registry](https://docs.registrystack.org/tutorials/first-breg/) |
+| **Registry Evidence** | Answer predefined questions using authoritative sources and return signed, minimum-disclosure assertions. A service can check adult status without receiving a name or date of birth. | [Get your first signed assertion](https://docs.registrystack.org/tutorials/first-evidence-assertion/) |
 
 Use these components independently or connect them through explicit
-configuration. Evidence Gateway can use Base Registry Engine or Registry Relay
-as a source and keeps its own authorization.
+configuration. Registry Evidence can use Base Registry Engine as a source and
+keeps its own authorization rules.
 
-**Registry Discovery** helps publish an approved index of providers.
-**Registry Manifest** describes what a registry exposes through portable
-metadata. Explore all five products in the
-[technical documentation](https://docs.registrystack.org/).
+A licensing office could use **Registry Document Generation** to create a PDF
+license, **Registry Notifications** to tell the applicant it's ready, and
+**Registry Booking** to reserve a pickup time. These are development names.
+Use the names and commands in the
+[documentation for your release](https://docs.registrystack.org/).
+
+## Publication and Discovery
+
+Both components are free to use. You can use either one independently.
+
+- [Registry Manifest](https://docs.registrystack.org/products/registry-manifest/)
+  is a publishing toolkit. Describe your services and datasets, check the
+  descriptions offline, and publish them as static files.
+- [Registry Discovery](https://docs.registrystack.org/start/discovery/)
+  is a building block that helps applications find providers. It indexes
+  descriptions from sources you approve, including DCAT 3 JSON-LD files
+  prepared without Manifest. A match grants no access to the provider's data.
 
 ## Explore the repositories
 
